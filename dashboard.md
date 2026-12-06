@@ -1,6 +1,6 @@
 # Duka Electronics Sales Dashboard (Looker Studio)
 
-**Public link:** <PASTE YOUR "ANYONE WITH THE LINK CAN VIEW" LOOKER STUDIO URL HERE>
+**Public link:** <https://datastudio.google.com/u/0/reporting/6a8335c5-f98a-4790-91ff-7ef80802a0c7/page/mM2EGs>
 
 Data source: `duka_dashboard_data.csv` (exported from `duka_sales.csv` with revenue added and ISO dates), imported into Google Sheets and connected to Looker Studio.
 
